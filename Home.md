@@ -99,28 +99,42 @@ _Comment faire sa place face à une concurrence démentielle ?_
 - Gratuit / Payant (sachant que le gratuit génère plus d'argent)
 - Cible (==> Connaitre la cible permet de de rajouter des éléments qui interessent les joueurs)
 
-- ! Quand t'as pas d'argent, tu fais ton jeu
-- ! Quand t'as investi de l'argent, tu fais le jeu du joueur
-- ! Si tu veux innover c'est au début, mais sinon c'est trop riqué
-- ! Console plus tard, d'abord commence par PC
-- ! Red Dead Redemption est le GTA du passé, Cyberpunk est le GTA du futur
-- ! Commencer par le solo, le multi "viendra" après
-- ! Ne pas faire de copies
+_! Quand t'as pas d'argent, tu fais ton jeu-
+
+_! Quand t'as investi de l'argent, tu fais le jeu du joueur-
+
+_! Si tu veux innover c'est au début, mais sinon c'est trop riqué-
+
+_! Console plus tard, d'abord commence par PC-
+
+_! Red Dead Redemption est le GTA du passé, Cyberpunk est le GTA du futur-
+
+_! Commencer par le solo, le multi "viendra" après-
+
+_! Ne pas faire de copies-
+
 
 ### Ecexution
 
 JMC : Coeur + diversité
 
-- ! Si tu sors un jeu en accès anticipé, il faut etre sur d'aller jusqu'au bout sinon t'es cramé
-- ! Kickstarter
-- ! Steam : nbre d'avis x 4 pour estimer le nombre d'achat
+_! Si tu sors un jeu en accès anticipé, il faut etre sur d'aller jusqu'au bout sinon t'es cramé-
+
+_! Kickstarter-
+
+_! Steam : nbre d'avis x 4 pour estimer le nombre d'achat-
+
 
 ### Répétition
 
-- ! Garder des concepts qui marchent et "changer" ce qui ne marche pas
-- ! une fois que t'as une communauté, la nourrir
+_! Garder des concepts qui marchent et "changer" ce qui ne marche pas-
+
+_! une fois que t'as une communauté, la nourrir-
+
 
 ### Amélioration
 
-- ! Si le jeu marche, l'améliorer (deuxième partie, DLC, ...)
-- ! Le jour ou t'as assez de ressource pour changer de stratégie, ok
+_! Si le jeu marche, l'améliorer (deuxième partie, DLC, ...)-
+
+_! Le jour ou t'as assez de ressource pour changer de stratégie, ok-
+
