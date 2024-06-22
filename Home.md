@@ -58,6 +58,11 @@
 - Collectionneur: 100% run (qui payent le plus)
 - Social: multi pour le fun
 
+# Investissement
+
+- Pour un jeu mobile, c'est plus facile d'aller voir des éditeurs de jeux vidéos, avec de la data
+- En début d'année surtout, les éditeurs peuvent être à l'écoute
+
 # Prez
 
 ## Objectif
